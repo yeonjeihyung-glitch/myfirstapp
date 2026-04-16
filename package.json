@@ -1,0 +1,12 @@
+{
+  "name": "myfirstapp",
+  "version": "1.0.0",
+  "description": "My first web app with login and signup pages",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

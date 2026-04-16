@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 style="color: #0ea5e9;">무료로 시작하기</h1>
+            <p>새로운 계정을 만들고 모든 기능을 활용해보세요.</p>
+        </div>
+
+        <form id="signupForm" onsubmit="handleSignup(event)">
+            <div class="form-group">
+                <label for="name">이름</label>
+                <input type="text" id="name" name="name" placeholder="홍길동" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">이메일 주소</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">비밀번호</label>
+                <input type="password" id="password" name="password" placeholder="8자 이상 입력" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirm-password">비밀번호 확인</label>
+                <input type="password" id="confirm-password" name="confirmPassword" placeholder="비밀번호를 다시 입력해주세요" required>
+            </div>
+
+            <div class="form-options" style="display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 24px;">
+                <label class="checkbox-wrapper">
+                    <input type="checkbox" name="terms" required>
+                    <span>약관 및 개인정보처리방침에 동의합니다. (필수)</span>
+                </label>
+                <label class="checkbox-wrapper">
+                    <input type="checkbox" name="marketing">
+                    <span>마케팅 정보 수신 약관에 동의합니다. (선택)</span>
+                </label>
+            </div>
+
+            <button type="submit" class="btn-primary"
+                style="background: linear-gradient(135deg, #0ea5e9 0%, #3b82f6 100%);">가입하기</button>
+        </form>
+
+        <div class="footer-link">
+            이미 계정이 있으신가요? <a href="login.html" style="color: #0ea5e9;">로그인하기</a>
+        </div>
+    </div>
+
+    <!-- JS 연동: 로컬 스토리지 회원가입 로직 -->
+    <script src="script.js"></script>
+</body>
+
+</html>
